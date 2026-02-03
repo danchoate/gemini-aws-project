@@ -1,35 +1,6 @@
-<div class="container mx-auto p-4">
-  <h1 class="text-3xl font-bold mb-4">{{ title() }}</h1>
-
-  <div class="flex space-x-4 mb-4">
-    <div class="flex flex-col">
-      <label for="game-select" class="mb-1">Game:</label>
-      <select id="game-select" (change)="onGameChange($event)" class="border p-2 rounded" [(ngModel)]="selectedGame">
-        <option *ngFor="let game of games" [value]="game">{{ game }}</option>
-      </select>
-    </div>
-
-    <div class="flex flex-col">
-      <label for="menu-select" class="mb-1">Menu:</label>
-      <select id="menu-select" (change)="onMenuChange($event)" class="border p-2 rounded" [(ngModel)]="selectedMenu">
-        <option *ngFor="let menu of menus" [value]="menu">{{ menu }}</option>
-      </select>
-    </div>
-
-    <div class="flex flex-col">
-      <label for="players-select" class="mb-1">Number of Players:</label>
-      <select id="players-select" (change)="onNumberOfPlayersChange($event)" class="border p-2 rounded" [(ngModel)]="selectedNumberOfPlayers">
-        <option *ngFor="let players of numberOfPlayers" [value]="players">{{ players }}</option>
-      </select>
-    </div>
-  </div>
-
-  <ag-grid-angular
-    style="height: 500px; width: 100%;"
-    class="ag-theme-alpine"
-    [rowData]="filteredData"
-    [columnDefs]="columnDefs"
-    [defaultColDef]="defaultColDef"
-  >
-  </ag-grid-angular>
+<div style="text-align:center">
+  <h1>
+    Welcome to {{ title }}!
+  </h1>
+  <img width="300" alt="Angular Logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTAgMjUwIj4KICAgIDxwYXRoIGZpbGw9IiNERDAwMzEiIGQ9Ik0xMjUgMzBMMzEuOSA2My4ybDE0LjIgMTIzLjFMMTI1IDIzMGw3OC45LTQzLjcgMTQuMi0xMjMuMXoiIC8+CiAgICA8cGF0aCBmaWxsPSIjQzMwMDJGIiBkPSJNMTI1IDMwdDguNiAxMy41TDEyNSAxODV2NDVMMTguOSA2My4yMjJMMTI1IDMweiIgLz4KICAgIDxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9IkJNMTI1IDUyLjE4NWwtNDMuNyA3NS40NzggNDMuNyA3NS40NzhsNDMuNy03NS40Nzh6IiAvPgogPC9zdmc+Cg==">
 </div>
